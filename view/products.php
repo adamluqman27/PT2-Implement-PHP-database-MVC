@@ -79,7 +79,7 @@ ob_start();
                 <div class="col-md-3">
                     <label for="scent" class="form-label">Scent <span class="text-danger" aria-hidden="true">*</span></label>
                     <?php
-                    $scents = ['BAYU', 'LIME', 'PEAR', 'CHARCOAL', 'CITRUS', 'KOPI', 'CREME', 'CUCUMBER', 'SPICE', 'APRICOT', 'LAVENDER', 'LAVENDER SAGE', 'TEH', 'ROSE', 'ROSE VANILLA', 'TEA TREE', 'WOODY', 'YLANG YLANG', 'ZASMINE', 'ZEN'];
+                    $scents = ['BAYU', 'LIME', 'PEAR', 'CHARCOAL', 'CITRUS', 'KOPI', 'CREME', 'CUCUMBER', 'SPICE', 'APRICOT', 'LAVENDER', 'LAVENDER SAGE', 'TEH', 'ROSE', 'ROSE VANILLA', 'TEA TREE', 'WOODY', 'YLANG YLANG', 'ZASMINE', 'ZEN', 'FLORA KL'];
                     $selectedScent = $aproduct['fld_product_scent'] ?? '';
                     ?>
                     <select name="product_scent" id="scent" class="form-select" required>

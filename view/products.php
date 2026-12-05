@@ -63,7 +63,7 @@ ob_start();
                 <div class="col-md-3">
                     <label for="product_size" class="form-label">Size <span class="text-danger" aria-hidden="true"></span></label>
                     <?php
-                    $sizes = ['25g']; // Boleh tambah lain-lain saiz kalau ada
+                    $sizes = ['25g','75g'];
                     $selectedSize = $aproduct['fld_product_size'] ?? '';
                     ?>
                     <select name="product_size" id="product_size" class="form-select" required>
